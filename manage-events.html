@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Events - CampusEvents</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="manage-events">
+  <nav class="navbar">
+    <a href="admin-dashboard.html" class="brand">🎓 CampusEvents Admin</a>
+    <div class="nav-links">
+      <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-user">👤 <strong id="adminNameDisplay">Admin</strong></div>
+      <a href="admin-dashboard.html">📊 Dashboard</a>
+      <a href="create-event.html">➕ Create Event</a>
+      <a href="manage-events.html" class="active">🗂️ Manage Events</a>
+      <button class="sidebar-btn" onclick="logout()">🚪 Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <h2 class="section-title">Manage Events & Registrations</h2>
+      <div id="manageAlert" class="alert"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event & Venue</th>
+              <th>Category</th>
+              <th>Date & Time</th>
+              <th>Status</th>
+              <th>Registration Link</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="manageEventsBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

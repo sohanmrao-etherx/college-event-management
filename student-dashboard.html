@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - CampusEvents</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="student-dashboard">
+  <nav class="navbar">
+    <a href="student-dashboard.html" class="brand">🎓 CampusEvents</a>
+    <div class="nav-links">
+      <span id="studentNameDisplay" style="font-size:0.9rem"></span>
+      <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2 class="section-title">Upcoming & Published Events</h2>
+    <div class="filter-bar">
+      <input type="text" id="searchInput" placeholder="Search events by name, description, or venue...">
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Technical">Technical</option>
+        <option value="Cultural">Cultural</option>
+        <option value="Sports">Sports</option>
+        <option value="Workshop">Workshop</option>
+        <option value="Seminar">Seminar</option>
+      </select>
+    </div>
+    <div id="eventsGrid" class="events-grid"></div>
+  </main>
+
+  <footer>© 2026 College Event Management System</footer>
+  <script src="script.js"></script>
+</body>
+</html>

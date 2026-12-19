@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - CampusEvents</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin-dashboard">
+  <nav class="navbar">
+    <a href="admin-dashboard.html" class="brand"> CampusEvents Admin</a>
+    <div class="nav-links">
+      <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-user">👤 <strong id="adminNameDisplay">Admin</strong></div>
+      <a href="admin-dashboard.html" class="active"> Dashboard</a>
+      <a href="create-event.html">➕ Create Event</a>
+      <a href="manage-events.html"> Manage Events</a>
+      <button class="sidebar-btn" onclick="logout()"> Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <h2 class="section-title">Admin Dashboard Overview</h2>
+      <div class="stats-grid">
+        <div class="stat-card"><h3>Total Events</h3><div class="stat-num" id="statTotal">0</div></div>
+        <div class="stat-card upcoming"><h3>Upcoming Events</h3><div class="stat-num" id="statUpcoming">0</div></div>
+        <div class="stat-card open"><h3>Registration Open</h3><div class="stat-num" id="statOpen">0</div></div>
+        <div class="stat-card completed"><h3>Completed Events</h3><div class="stat-num" id="statCompleted">0</div></div>
+      </div>
+
+      <h3 style="margin-bottom:0.8rem">Recently Created Events</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event Name</th>
+              <th>Category</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Google Form</th>
+            </tr>
+          </thead>
+          <tbody id="recentEventsBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

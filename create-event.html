@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Event - CampusEvents</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="create-event">
+  <nav class="navbar">
+    <a href="admin-dashboard.html" class="brand">🎓 CampusEvents Admin</a>
+    <div class="nav-links">
+      <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-user">👤 <strong id="adminNameDisplay">Admin</strong></div>
+      <a href="admin-dashboard.html">📊 Dashboard</a>
+      <a href="create-event.html" class="active">➕ Create Event</a>
+      <a href="manage-events.html">🗂️ Manage Events</a>
+      <button class="sidebar-btn" onclick="logout()">🚪 Logout</button>
+    </aside>
+
+    <main class="main-content">
+      <h2 class="section-title" id="pageHeading">Create New Event</h2>
+      <div class="card">
+        <div id="formAlert" class="alert"></div>
+        <form id="eventForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="eventName">Event Name *</label>
+              <input type="text" id="eventName" required>
+            </div>
+            <div class="form-group">
+              <label for="eventCategory">Event Category *</label>
+              <select id="eventCategory" required>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Seminar">Seminar</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="eventDesc">Event Description *</label>
+              <textarea id="eventDesc" required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Event Date *</label>
+              <input type="date" id="eventDate" required>
+            </div>
+            <div class="form-group">
+              <label for="eventTime">Event Time *</label>
+              <input type="time" id="eventTime" required>
+            </div>
+            <div class="form-group">
+              <label for="eventVenue">Event Venue *</label>
+              <input type="text" id="eventVenue" placeholder="e.g., Main Auditorium" required>
+            </div>
+            <div class="form-group">
+              <label for="eventDeadline">Registration Deadline *</label>
+              <input type="date" id="eventDeadline" required>
+            </div>
+            <div class="form-group">
+              <label for="maxParticipants">Maximum Participants (Optional)</label>
+              <input type="number" id="maxParticipants" min="1" placeholder="e.g., 100">
+            </div>
+            <div class="form-group">
+              <label for="eventPoster">Event Poster / Image (Max 1.5 MB)</label>
+              <input type="file" id="eventPoster" accept="image/*">
+              <img id="posterPreview" class="poster-preview hidden" alt="Poster Preview">
+            </div>
+            <div class="form-group full">
+              <label for="googleFormUrl">Google Form Registration URL *</label>
+              <input type="url" id="googleFormUrl" placeholder="https://docs.google.com/forms/... or https://forms.gle/..." required>
+            </div>
+            <div class="form-group full">
+              <label for="sheetUrl">Linked Google Sheet Responses URL (Optional)</label>
+              <input type="url" id="sheetUrl" placeholder="https://docs.google.com/spreadsheets/...">
+            </div>
+          </div>
+          <button type="submit" id="submitEventBtn" class="btn btn-primary">Publish Event</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
